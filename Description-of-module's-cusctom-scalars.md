@@ -1,5 +1,0 @@
-This module uses the following custom scalars:
-
-# Long
-
-The `Long` scalar type represents non-fractional signed whole numeric values. `Long` can represent values from -(2^52) to 2^52 - 1, inclusive.
